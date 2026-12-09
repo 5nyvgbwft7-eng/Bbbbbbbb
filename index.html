@@ -242,6 +242,38 @@ input:focus-visible,button:focus-visible{outline:2px solid var(--yd);outline-off
 #eqs{width:100%;height:150px;display:block}
 .eqr{display:flex;justify-content:space-around;margin-top:8px}.eqr button{font-size:13px;color:var(--mu);padding:5px 10px;border-radius:6px}.eqr button.on{background:var(--card2);color:var(--tx)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* --- Binance-accurate assets page (measured from the user's screenshot, 1pt = 1.5px) --- */
+.atabs{font-size:18px;font-weight:600;gap:20px;padding:12px 16px 10px}
+.as{padding:16px 16px}
+.as .lab{font-size:13px}
+.as .big{font-size:30px;font-weight:600;letter-spacing:-.2px}
+.as .big small{font-size:14px;font-weight:500}
+.as .som{font-size:13px}
+.pday{font-size:13px;margin-top:10px}.pday .dl{border-bottom:1px dotted var(--mu)}
+.spk,.eqt{display:none!important}
+.qa{margin-top:22px}.qa i{width:50px;height:50px;border-radius:13px}.qa button{font-size:12.5px;gap:8px}.qa svg{width:22px;height:22px;stroke-width:1.8}
+.box{border-radius:14px;padding:14px 13px;margin-top:14px}
+.box h3{font-size:14px;margin-bottom:10px}
+.dist{height:6px!important}
+.ar{padding:14px 0}
+.ar .ci{width:24px;height:24px;font-size:11px;color:#fff}
+.ar .nm{gap:12px;align-items:flex-start}
+.ar .nm b{font-size:14px;font-weight:600;line-height:1.25}
+.ar .nm small{font-size:12px}
+.ar .rt b{font-size:14px;font-weight:600;line-height:1.25}
+.ar .rt small{font-size:12px}
+.ar .up{margin:8px 0 0 36px;font-size:12px}.ar .up>span:last-child{white-space:nowrap}.pl{white-space:nowrap}
+.ar .bt{margin-top:12px;gap:8px}
+.ar .bt button{height:28px;padding:0 20px;font-size:12.5px;font-weight:500;border-radius:6px}
+.nav button{font-size:11px;gap:4px;padding:7px 0 6px}
+.nav button svg{width:26px;height:26px;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.nav button svg .acc{fill:none}
+.nav button.on{color:var(--tx);font-weight:600}
+.nav button.on svg .acc{fill:#f0b90b;stroke:#f0b90b}
+.aib{width:40px;height:40px;border-radius:12px;background:linear-gradient(150deg,#ffe066,#f0b90b)}
+.aib svg{width:26px;height:26px;transform:rotate(-45deg);fill:#1e2329;stroke:none}
+.aib svg path{fill:none;stroke:#1e2329;stroke-width:1.8;stroke-linecap:round}
 </style>
 </head>
 <body>
@@ -308,7 +340,7 @@ input:focus-visible,button:focus-visible{outline:2px solid var(--yd);outline-off
       <button class="hico" id="hist" aria-label="История"><svg viewBox="0 0 24 24"><path d="M14 3H6v18h6"/><path d="M14 3l4 4v4"/><circle cx="17" cy="17" r="4.2"/><path d="M17 15v2.2l1.4 1"/></svg></button></div>
     <div class="big num"><span id="tot">0</span><small>USDT <span class="caret sm"></span></small></div>
     <div class="som num" id="som">≈ 0 c</div>
-    <div class="pday num" id="pdayw"><span class="dl">PNL за сегодня</span> <span id="pday">0</span> <span class="mu">›</span><svg class="spk" id="spk" viewBox="0 0 60 22" aria-hidden="true"><path id="spkp" d=""/></svg></div><button class="eqt" id="eqt" aria-label="График"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><div class="eqc" id="eqc"><div class="eqv num" id="eqv"></div><svg id="eqs" viewBox="0 0 340 150" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="eqg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b90b" stop-opacity=".35"/><stop offset="1" stop-color="#f0b90b" stop-opacity="0"/></linearGradient></defs><path id="eqa" fill="url(#eqg)" d=""/><path id="eql" fill="none" stroke="#f0b90b" stroke-width="2" d=""/></svg><div class="eqlo num" id="eqlo"></div><div class="eqr" id="eqr"><button data-r="1">1д</button><button data-r="7" class="on">7д</button><button data-r="30">30д</button><button data-r="180">180д</button><button data-r="360">360д</button></div></div>
+    <div class="pday num" id="pdayw"><span class="pl">P<span class="dl">NL за сегодня</span></span> <span id="pday">0</span> <span class="mu">›</span><svg class="spk" id="spk" viewBox="0 0 60 22" aria-hidden="true"><path id="spkp" d=""/></svg></div><button class="eqt" id="eqt" aria-label="График"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><div class="eqc" id="eqc"><div class="eqv num" id="eqv"></div><svg id="eqs" viewBox="0 0 340 150" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="eqg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b90b" stop-opacity=".35"/><stop offset="1" stop-color="#f0b90b" stop-opacity="0"/></linearGradient></defs><path id="eqa" fill="url(#eqg)" d=""/><path id="eql" fill="none" stroke="#f0b90b" stroke-width="2" d=""/></svg><div class="eqlo num" id="eqlo"></div><div class="eqr" id="eqr"><button data-r="1">1д</button><button data-r="7" class="on">7д</button><button data-r="30">30д</button><button data-r="180">180д</button><button data-r="360">360д</button></div></div>
     <div class="qa">
       <button id="dep"><i><svg viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></svg></i>Внести</button>
       <button class="na"><i><svg viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6"/></svg></i>Отправка</button>
@@ -324,11 +356,11 @@ input:focus-visible,button:focus-visible{outline:2px solid var(--yd);outline-off
 <section class="page" id="pg-t"><div class="top">Торговля</div></section>
 </div>
 <nav class="nav" id="nav">
-  <button data-p="h"><svg viewBox="0 0 24 24"><path d="M12 3l4 4-4 4-4-4zM5 10l3 3-3 3-3-3zM19 10l3 3-3 3-3-3zM12 13l4 4-4 4-4-4z"/></svg>Главная</button>
-  <button data-p="m"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/><path d="M3 21h18"/></svg>Рынки</button>
-  <button data-p="t"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg>Торговля</button>
-  <button data-p="f" class="on"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg>Фьючерсы</button>
-  <button data-p="a"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M7 6V4h10v2"/><path d="M15 15h2"/></svg>Активы</button>
+  <button data-p="h"><svg viewBox="0 0 26 26"><path d="M13 3.5l3.2 3.2L13 9.9 9.8 6.7z"/><path d="M6.7 9.8l3.2 3.2-3.2 3.2L3.5 13z"/><path d="M19.3 9.8l3.2 3.2-3.2 3.2-3.2-3.2z"/><path d="M13 16.1l3.2 3.2L13 22.5l-3.2-3.2z"/><path d="M13 11.3l1.7 1.7-1.7 1.7-1.7-1.7z"/></svg>Главная</button>
+  <button data-p="m"><svg viewBox="0 0 26 26"><path d="M4 16l5.5-5.5 4 4L21 7"/><path d="M16.5 7H21v4.5"/><path d="M4 21h18"/></svg>Рынки</button>
+  <button data-p="t"><svg viewBox="0 0 26 26"><path d="M5 12.5a8 8 0 0 1 14.2-5"/><path d="M19.8 3.8v4.1h-4.1"/><path d="M21 13.5a8 8 0 0 1-14.2 5"/><path d="M6.2 22.2v-4.1h4.1"/><path class="acc" d="M13 10.4l2.6 2.6-2.6 2.6-2.6-2.6z"/></svg>Торговля</button>
+  <button data-p="f" class="on"><svg viewBox="0 0 26 26"><path d="M14 21.5H6.5a1.5 1.5 0 0 1-1.5-1.5V5a1.5 1.5 0 0 1 1.5-1.5H15l4 4V12"/><path d="M9 9h6M9 12.5h6M9 16h3"/><path class="acc" d="M18.5 15.6l2.4 2.4-2.4 2.4-2.4-2.4z"/></svg>Фьючерсы</button>
+  <button data-p="a"><svg viewBox="0 0 26 26"><path d="M20.5 9V6.5a1.5 1.5 0 0 0-1.5-1.5H6A2 2 0 0 0 4 7v12a2 2 0 0 0 2 2h13a1.5 1.5 0 0 0 1.5-1.5V17"/><path d="M4.5 9H20a1.5 1.5 0 0 1 1.5 1.5v5A1.5 1.5 0 0 1 20 17H4.5"/><path class="acc" d="M15.5 10.6l2.4 2.4-2.4 2.4-2.4-2.4z"/></svg>Активы</button>
 </nav>
 <div class="ov" id="ov"></div>
 <div class="sheet" id="sh"><div class="sh"><span id="sht"></span><button id="shx" aria-label="Закрыть">×</button></div><div class="sb" id="shb"></div></div>
@@ -595,10 +627,9 @@ function renderAssets(){var mb=marginBal(),hide=S.hide;eqPush();renderEq();
   var used=crossIMsum()+isoIM(),om=ordMg(),fr=Math.max(0,avail()),tot=fr+used+om||1;
   $("dist").innerHTML='<i style="width:8%;background:#3d7bfd"></i><i style="width:30%;background:#f0b90b"></i><i style="width:62%;background:#7fc8ff"></i>';
   var h="";
-  COINS.forEach(function(c){var s=c[0]+"USDT",p=S.pos[s],m=M[s],q=p?p.q:0,val=p?p.q*markOf(p):0,u=p?upnl(p):0,r=p?roi(p):0,cls=u>0?"g":u<0?"r":"g";
-    h+='<div class="ar"><div class="t"><div class="nm"><span class="ci" style="background:'+c[2]+';color:#fff">'+c[0].charAt(0)+'</span><div><b>'+c[0]+'</b><small>'+c[1]+'</small></div></div><div class="rt"><b class="num">'+(hide?"****":q?f(q,8):"0")+'</b><small class="num">'+(hide?"****":f(val,2)+" USDT")+'</small></div></div>'
-     +'<div class="up"><span>Нереализованный PnL</span><span class="num '+cls+'">'+(hide?"****":sg(u,2)+" USDT ("+sg(r,2)+" %)")+'</span></div>'
-     +'<div class="up"><span>Цена</span><span class="num">'+(m?f(m.p,m.d)+' <span class="'+(m.chg>=0?"g":"r")+'">'+sg(m.chg,2)+' %</span>':"--")+'</span></div>'
+  COINS.forEach(function(c){var s=c[0]+"USDT",p=S.pos[s],q=p?p.q:0,val=p?p.q*markOf(p):0,u=p?upnl(p):0,r=p?roi(p):0,cls=u>=0?"g":"r";
+    h+='<div class="ar"><div class="t"><div class="nm"><span class="ci" style="background:'+c[2]+'">'+c[0].charAt(0)+'</span><div><b>'+c[0]+'</b><small>'+c[1]+'</small></div></div><div class="rt"><b class="num">'+(hide?"****":q?f(q,8):"0")+'</b><small class="num">'+(hide?"****":f(val,8)+" USDT")+'</small></div></div>'
+     +(p?'<div class="up"><span>Нереализованный PnL</span><span class="num '+cls+'">'+(hide?"****":sg(u,8)+" USDT ("+sg(r,2)+" %)")+'</span></div>':'')
      +'<div class="bt"><button class="na">Earn</button><button data-go="f" data-s="'+s+'">Торговля</button></div></div>'});
   $("alist").innerHTML=h}
 function fitBig(){var e=document.querySelector(".as .big");if(!e||!e.clientWidth)return;var fs=30;e.style.fontSize=fs+"px";while(e.scrollWidth>e.clientWidth&&fs>18){fs--;e.style.fontSize=fs+"px"}}
@@ -694,7 +725,7 @@ setPct(0);feed();renderAll();connect();if(S.repaired){var n=S.repaired;delete S.
 setInterval(function(){simTick();if(live&&DG.mode==="ws"&&lastDepthSym!==S.sym){lastDepthSym=S.sym;depth()}engine();tickK();renderAll()},1000);
 })();
 </script>
-<div class="aib" id="aib" aria-hidden="true"><span>ИИ</span></div>
+<div class="aib" id="aib" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="10" r="1.5"/><circle cx="15" cy="10" r="1.5"/><path d="M8.6 14.2c1.9 1.9 4.9 1.9 6.8 0"/></svg></div>
 <script>
 (function(){var b=document.getElementById("aib"),W=52,side="l",y=0,drag=null;
 function place(){var vw=innerWidth,vh=innerHeight;y=Math.min(Math.max(y,70),vh-150);b.style.top=y+"px";b.style.left=(side==="l"?-8:vw-W+8)+"px"}
